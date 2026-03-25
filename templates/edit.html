@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Task</title>
+</head>
+<body>
+    <h2>Edit Task</h2>
+
+    <form action="/edit/{{ todo.id }}" method="post">
+        <input type="text" name="task" value="{{ todo.task }}" required>
+        <button type="submit">Save</button>
+    </form>
+
+    <a href="/">Back</a>
+</body>
+</html>
